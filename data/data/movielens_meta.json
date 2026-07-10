@@ -1,0 +1,17 @@
+{
+  "dataset_name": "movielens",
+  "graph_name": "cosine_topk20",
+  "node_features": [
+    "num_ratings",
+    "mean_rating",
+    "std_rating",
+    "min_rating",
+    "max_rating"
+  ],
+  "label_columns": [
+    "gender_label",
+    "age_label",
+    "occupation_label"
+  ],
+  "num_nodes": 6040
+}
